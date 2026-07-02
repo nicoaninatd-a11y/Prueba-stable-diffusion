@@ -1,0 +1,19 @@
+# Imágenes generadas
+*.png
+*.jpg
+*.jpeg
+
+# Cache de modelos / Hugging Face
+.cache/
+**/huggingface/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Claves y secretos (¡nunca subir!)
+.env
+*.key
